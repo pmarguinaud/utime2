@@ -1,0 +1,10 @@
+/Makefile
+/Makefile.old
+/MYMETA.*
+/blib/
+/pm_to_blib
+/*.o
+/*.bs
+/utime2.c
+/utime2-*/
+/utime2-*.tar.gz
